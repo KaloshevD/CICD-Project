@@ -15,6 +15,6 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: YOUR_DOCKERHUB_USER/notes-frontend:latest
+          image: kaloshev/notes-frontend:latest
           ports:
             - containerPort: 80
